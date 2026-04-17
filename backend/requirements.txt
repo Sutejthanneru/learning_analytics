@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+motor
+pydantic
+pydantic-settings
+cors
+passlib
+bcrypt
+pyjwt
